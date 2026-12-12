@@ -6,7 +6,7 @@ Diagnostische Lernapp fuer den Einstieg in Elektrotechnik, Elektronik sowie Steu
 
 Schuelerinnen und Schueler koennen die App direkt im Browser oeffnen:
 
-https://joachim-scharr.github.io/TFE-Eingangstest/
+https://bs1-et.github.io/TFE-Eingangstest/
 
 Die App laeuft vollstaendig im Browser. Es werden keine Daten an einen Server uebertragen.
 
