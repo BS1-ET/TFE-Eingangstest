@@ -243,8 +243,19 @@
       .button-row button, .feedback-actions button { width: 100%; }
     }
   </style>
+<meta name="color-scheme" content="light dark">
+<script>/*BS1-DARKMODE*/try{var t=localStorage.getItem("lernfit_thema")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.dataset.theme=t;}catch(e){}function themaWechseln(){var d=document.documentElement,t=d.dataset.theme==="dark"?"light":"dark";d.dataset.theme=t;try{localStorage.setItem("lernfit_thema",t)}catch(e){}document.querySelectorAll(".themaknopf").forEach(function(b){b.textContent=t==="dark"?"☀️ Hell":"🌙 Dunkel"})}document.addEventListener("DOMContentLoaded",function(){var t=document.documentElement.dataset.theme;document.querySelectorAll(".themaknopf").forEach(function(b){b.textContent=t==="dark"?"☀️ Hell":"🌙 Dunkel"})});</script>
+<style>
+/* BS1-DARKMODE */
+html[data-theme=dark]{color-scheme:dark;--bg:#252b2d;--surface:#1c1c1c;--surface-alt:#202525;--text:#e2eaec;--muted:#e2e7e9;--line:#3e4547;--primary-soft:#351b18;--success-soft:#27382e;--warning-soft:#413822;--danger-soft:#372121}
+html[data-theme=dark] body{background-color:#121418;color:#e6e8eb}
+html[data-theme=dark] body{background:radial-gradient(circle at top right, rgba(31, 95, 115, 0.08), transparent 24rem),
+        linear-gradient(180deg, #1c2626 0%, var(--bg) 100%);color:#e2eaec}html[data-theme=dark] .hero p{color:#e2e7e9}html[data-theme=dark] .pill,html[data-theme=dark] .meta-item{color:#e2e7e9}html[data-theme=dark] .progress-label{color:#e2e7e9}html[data-theme=dark] .progress-bar{background:#323a3c}html[data-theme=dark] .section-index{color:#de7d7d}html[data-theme=dark] .section-status.active{background:#1d282b}html[data-theme=dark] .section-status.done .section-index{color:#afdcc1}html[data-theme=dark] .section-status span:last-child,html[data-theme=dark] .small-note{color:#e2e7e9}html[data-theme=dark] .section-panel > p,html[data-theme=dark] .results-panel > p,html[data-theme=dark] .teacher-card > p{color:#e2e7e9}html[data-theme=dark] .question-meta span{color:#e2e7e9}html[data-theme=dark] input[type="text"],html[data-theme=dark] input[type="number"],html[data-theme=dark] select,html[data-theme=dark] textarea{background:#1c1c1c;color:#e2eaec}html[data-theme=dark] button.secondary{color:#de7d7d}html[data-theme=dark] button.ghost{color:#e2e7e9}html[data-theme=dark] .tone-success{color:#afdcc1}html[data-theme=dark] .tone-warning{color:#f7e7b3}html[data-theme=dark] .tone-danger{color:#d8a3a3}
+html[data-theme=dark] input,html[data-theme=dark] select,html[data-theme=dark] textarea{background-color:#1c1f25;color:#e6e8eb;border-color:#59606b}html[data-theme=dark] input::placeholder{color:#7d838c}html[data-theme=dark] a{color:#90caf9}html[data-theme=dark] main svg:not(.icon):not([width="16"]):not([width="20"]):not([width="24"]),html[data-theme=dark] canvas{background-color:#fff;border-radius:6px;filter:brightness(.92)}html[data-theme=dark] header img,html[data-theme=dark] header .logo{background:#fff;border-radius:8px;padding:3px 6px}html[data-theme=dark] header .logo svg{background:none;filter:none}
+.themaknopf{border:1px solid rgba(128,128,128,.55);background:transparent;color:inherit;border-radius:18px;padding:6px 12px;cursor:pointer;font-size:14px;white-space:nowrap}header .themaknopf{margin-left:auto}.themaknopf.schwebend{position:fixed;top:8px;right:10px;z-index:99;background:rgba(255,255,255,.92);color:#202124}html[data-theme=dark] .themaknopf.schwebend{background:rgba(28,31,37,.92);color:#e6e8eb}@media print{.themaknopf{display:none}}
+</style>
 </head>
-<body>
+<body><button type="button" class="themaknopf schwebend" onclick="themaWechseln()" title="Hell/Dunkel umschalten">🌙 Dunkel</button>
 <!-- Rücksprung zur TFE-1-Übersicht -->
 <style>#tfeLeiste{background:#C62828;padding:5px 14px;font:13px/1.4 "Segoe UI",Arial,sans-serif;position:relative;z-index:50}#tfeLeiste a{color:#fff;text-decoration:none;font-weight:600}#tfeLeiste a:hover{text-decoration:underline}@media print{#tfeLeiste{display:none}}</style>
 <div id="tfeLeiste"><a href="https://bs1-et.github.io/TFE1/" title="Zur Übersicht aller Seiten der TFE 1">🏠 Übersicht TFE 1</a></div>
