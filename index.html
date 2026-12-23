@@ -244,7 +244,7 @@
     }
   </style>
 <meta name="color-scheme" content="light dark">
-<script>/*BS1-DARKMODE*/try{var t=localStorage.getItem("lernfit_thema")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.dataset.theme=t;}catch(e){}function themaWechseln(){var d=document.documentElement,t=d.dataset.theme==="dark"?"light":"dark";d.dataset.theme=t;try{localStorage.setItem("lernfit_thema",t)}catch(e){}document.querySelectorAll(".themaknopf").forEach(function(b){b.textContent=t==="dark"?"☀️ Hell":"🌙 Dunkel"})}document.addEventListener("DOMContentLoaded",function(){var t=document.documentElement.dataset.theme;document.querySelectorAll(".themaknopf").forEach(function(b){b.textContent=t==="dark"?"☀️ Hell":"🌙 Dunkel"})});</script>
+<script>/*BS1-DARKMODE-2*/function themaSys(){try{return matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}catch(e){return "light"}}function themaKnopf(){var t=document.documentElement.dataset.theme;document.querySelectorAll(".themaknopf").forEach(function(b){b.innerHTML=t==="dark"?'<span class="ti">☀️</span><span class="tt"> Hell</span>':'<span class="ti">🌙</span><span class="tt"> Dunkel</span>';b.title=t==="dark"?"Auf hell umschalten":"Auf dunkel umschalten"})}(function(){var t=null;try{t=sessionStorage.getItem("lernfit_thema")}catch(e){}document.documentElement.dataset.theme=t||themaSys();try{matchMedia("(prefers-color-scheme: dark)").addEventListener("change",function(){var s=null;try{s=sessionStorage.getItem("lernfit_thema")}catch(e){}if(!s){document.documentElement.dataset.theme=themaSys();themaKnopf()}})}catch(e){}})();function themaWechseln(){var d=document.documentElement,t=d.dataset.theme==="dark"?"light":"dark";d.dataset.theme=t;try{sessionStorage.setItem("lernfit_thema",t)}catch(e){}themaKnopf()}document.addEventListener("DOMContentLoaded",themaKnopf);</script>
 <style>
 /* BS1-DARKMODE */
 html[data-theme=dark]{color-scheme:dark;--bg:#252b2d;--surface:#1c1c1c;--surface-alt:#202525;--text:#e2eaec;--muted:#e2e7e9;--line:#3e4547;--primary-soft:#351b18;--success-soft:#27382e;--warning-soft:#413822;--danger-soft:#372121}
@@ -255,7 +255,7 @@ html[data-theme=dark] input,html[data-theme=dark] select,html[data-theme=dark] t
 .themaknopf{border:1px solid rgba(128,128,128,.55);background:transparent;color:inherit;border-radius:18px;padding:6px 12px;cursor:pointer;font-size:14px;white-space:nowrap}header .themaknopf{margin-left:auto}.themaknopf.schwebend{position:fixed;top:8px;right:10px;z-index:99;background:rgba(255,255,255,.92);color:#202124}html[data-theme=dark] .themaknopf.schwebend{background:rgba(28,31,37,.92);color:#e6e8eb}@media print{.themaknopf{display:none}}
 </style>
 </head>
-<body><button type="button" class="themaknopf schwebend" onclick="themaWechseln()" title="Hell/Dunkel umschalten">🌙 Dunkel</button>
+<body><button type="button" class="themaknopf schwebend" onclick="themaWechseln()" title="Hell/Dunkel umschalten"><span class="ti">🌙</span><span class="tt"> Dunkel</span></button>
 <!-- Rücksprung zur TFE-1-Übersicht -->
 <style>#tfeLeiste{background:#C62828;padding:5px 14px;font:13px/1.4 "Segoe UI",Arial,sans-serif;position:relative;z-index:50}#tfeLeiste a{color:#fff;text-decoration:none;font-weight:600}#tfeLeiste a:hover{text-decoration:underline}@media print{#tfeLeiste{display:none}}</style>
 <div id="tfeLeiste"><a href="https://bs1-et.github.io/TFE1/" title="Zur Übersicht aller Seiten der TFE 1">🏠 Übersicht TFE 1</a></div>
